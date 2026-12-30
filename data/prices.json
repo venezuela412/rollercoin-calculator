@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T14:26:06+00:00",
+  "updatedAt": "2026-12-30T23:40:07+00:00",
   "source": "coingecko",
   "usd": {
-    "algorand": 0.118381,
-    "binancecoin": 461.24,
-    "bitcoin": 49010,
-    "dogecoin": 0.04704531,
-    "ethereum": 1591.34,
-    "litecoin": 40.11,
+    "algorand": 0.11739,
+    "binancecoin": 462.79,
+    "bitcoin": 49901,
+    "dogecoin": 0.04688075,
+    "ethereum": 1588.11,
+    "litecoin": 39.94,
     "matic-network": 0.126156,
-    "ripple": 0.758118,
-    "solana": 60.67,
-    "tether": 0.999194,
-    "tron": 0.285995
+    "ripple": 0.755638,
+    "solana": 60.16,
+    "tether": 0.9992,
+    "tron": 0.286488
   }
 }
